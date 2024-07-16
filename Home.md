@@ -8,4 +8,4 @@ Here are the test cases, provided by Guru99, that will be automated as part of t
 
 ![Testcase-v3](https://github.com/user-attachments/assets/de05769a-35d5-47e9-98e8-9137ec6d67b0)
 
-![Testcase-v4](https://github.com/user-attachments/assets/be1e7c1c-1734-4bd4-bac1-8c3671574453)
+![Testcase-v4](https://github.com/user-attachments/assets/984626ad-de1f-4486-8c42-e102ce46c514)
